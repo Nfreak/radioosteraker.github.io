@@ -1,458 +1,453 @@
 <!doctype html>
 <html lang="sv">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex, nofollow">
-  <meta name="description" content="Tillfällig informationssida för Radio Österåker.">
-  <title>Radio Österåker – tillfällig informationssida</title>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <meta name="robots" content="noindex, nofollow">
+ <meta name="description" content="Tillfällig informationssida för Radio Österåker.">
+ <title>Radio Österåker – tillfällig informationssida</title>
 
-  <style>
-    :root {
-      color-scheme: light;
-      --ink: #173e43;
-      --paper: #f5f3ec;
-      --muted: #52696b;
-    }
+ <style>
+ :root {
+ color-scheme: light;
+ --ink: #173e43;
+ --paper: #f5f3ec;
+ --muted: #52696b;
+ }
 
-    * {
-      box-sizing: border-box;
-    }
+ * {
+ box-sizing: border-box;
+ }
 
-    body {
-      margin: 0;
-      background: var(--paper);
-      color: var(--ink);
-      font-family: Arial, Helvetica, sans-serif;
-      line-height: 1.65;
-    }
+ body {
+ margin: 0;
+ background: var(--paper);
+ color: var(--ink);
+ font-family: Arial, Helvetica, sans-serif;
+ line-height: 1.65;
+ }
 
-    .wrap {
-      width: min(100% - 44px, 1000px);
-      margin: auto;
-    }
+ .wrap {
+ width: min(100% - 44px, 1000px);
+ margin: auto;
+ }
 
-    header {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-      padding: 30px 0;
-      border-bottom: 1px solid #cbd5d0;
-    }
+ header {
+ display: flex;
+ align-items: center;
+ gap: 8px;
+ flex-wrap: wrap;
+ padding: 30px 0;
+ border-bottom: 1px solid #cbd5d0;
+ }
 
-    .logo {
-      display: block;
-      width: 180px;
-      max-width: 28%;
-      height: auto;
-    }
+ .logo {
+ display: block;
+ width: 180px;
+ max-width: 28%;
+ height: auto;
+ }
 
-    .brand {
-      font-size: clamp(21px, 4.5vw, 42px);
-      font-weight: 700;
-      line-height: 1.2;
-      white-space: nowrap;
-    }
+ .brand {
+ font-size: clamp(21px, 4.5vw, 42px);
+ font-weight: 700;
+ line-height: 1.2;
+ white-space: nowrap;
+ }
 
-    main {
-      padding: 70px 0 65px;
-    }
+ main {
+ padding: 70px 0 65px;
+ }
 
-    .eyebrow {
-      font-size: 13px;
-      font-weight: 700;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      color: var(--muted);
-    }
+ .eyebrow {
+ font-size: 13px;
+ font-weight: 700;
+ letter-spacing: 2px;
+ text-transform: uppercase;
+ color: var(--muted);
+ }
 
-    h1 {
-      max-width: 800px;
-      font-family: Georgia, serif;
-      font-weight: 400;
-      font-size: clamp(38px, 6.5vw, 68px);
-      line-height: 1.08;
-      letter-spacing: -1.5px;
-      margin: 20px 0 28px;
-    }
+ h1 {
+ max-width: 800px;
+ font-family: Georgia, serif;
+ font-weight: 400;
+ font-size: clamp(38px, 6.5vw, 68px);
+ line-height: 1.08;
+ letter-spacing: -1.5px;
+ margin: 20px 0 28px;
+ }
 
-    .intro {
-      max-width: 690px;
-      font-size: 21px;
-    }
+ .intro {
+ max-width: 690px;
+ font-size: 21px;
+ }
 
-    .notice {
-      margin: 42px 0 0;
-      padding: 28px 32px;
-      border-left: 4px solid #ba8b3a;
-      background: #fffdf7;
-      max-width: 760px;
-    }
+ .notice {
+ margin: 42px 0 0;
+ padding: 28px 32px;
+ border-left: 4px solid #ba8b3a;
+ background: #fffdf7;
+ max-width: 760px;
+ }
 
-    .notice.latest {
-      border-left-color: var(--ink);
-    }
+ .notice.latest {
+ border-left-color: var(--ink);
+ }
 
-    .notice + .notice {
-      margin-top: 24px;
-    }
+ .notice + .notice {
+ margin-top: 24px;
+ }
 
-    .update-meta {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 14px;
-      color: var(--muted);
-      font-size: 14px;
-    }
+ .update-meta {
+ display: flex;
+ align-items: center;
+ flex-wrap: wrap;
+ gap: 10px;
+ margin-bottom: 14px;
+ color: var(--muted);
+ font-size: 14px;
+ }
 
-    .update-label {
-      padding: 3px 10px;
-      border-radius: 4px;
-      background: var(--ink);
-      color: #fff;
-      font-size: 12px;
-      font-weight: 700;
-    }
+ .update-label {
+ padding: 3px 10px;
+ border-radius: 4px;
+ background: var(--ink);
+ color: #fff;
+ font-size: 12px;
+ font-weight: 700;
+ }
 
-    h2 {
-      margin: 0 0 10px;
-      font-size: 21px;
-      line-height: 1.4;
-    }
+ h2 {
+ margin: 0 0 10px;
+ font-size: 21px;
+ line-height: 1.4;
+ }
 
-    p {
-      margin: 0 0 18px;
-    }
+ p {
+ margin: 0 0 18px;
+ }
 
-    p:last-child {
-      margin-bottom: 0;
-    }
+ p:last-child {
+ margin-bottom: 0;
+ }
 
-    .thanks {
-      margin-top: 34px;
-      font-family: Georgia, serif;
-      font-size: 25px;
-    }
+ .thanks {
+ margin-top: 34px;
+ font-family: Georgia, serif;
+ font-size: 25px;
+ }
 
-    .listen-button {
-      display: inline-block;
-      padding: 12px 22px;
-      background: var(--ink);
-      color: #fff;
-      border-radius: 6px;
-      text-decoration: none;
-      font-size: 18px;
-      font-weight: 700;
-    }
+ .listen-button {
+ display: inline-block;
+ padding: 12px 22px;
+ background: var(--ink);
+ color: #fff;
+ border-radius: 6px;
+ text-decoration: none;
+ font-size: 18px;
+ font-weight: 700;
+ }
 
-    .listen-button:hover {
-      background: #24565c;
-    }
+ .listen-button:hover {
+ background: #24565c;
+ }
 
-    .listen-button:focus-visible {
-      outline: 3px solid #ba8b3a;
-      outline-offset: 4px;
-    }
+ .listen-button:focus-visible {
+ outline: 3px solid #ba8b3a;
+ outline-offset: 4px;
+ }
 
-    .listen-help {
-      margin-top: 12px;
-      font-size: 14px;
-      color: var(--muted);
-    }
+ .listen-help {
+ margin-top: 12px;
+ font-size: 14px;
+ color: var(--muted);
+ }
 
-    footer {
-      padding: 24px 0 32px;
-      border-top: 1px solid #cbd5d0;
-      font-size: 14px;
-      color: var(--muted);
-      display: flex;
-      justify-content: space-between;
-      gap: 14px;
-      flex-wrap: wrap;
-    }
+ footer {
+ padding: 24px 0 32px;
+ border-top: 1px solid #cbd5d0;
+ font-size: 14px;
+ color: var(--muted);
+ display: flex;
+ justify-content: space-between;
+ gap: 14px;
+ flex-wrap: wrap;
+ }
 
-    @media (max-width: 520px) {
-      main {
-        padding: 42px 0;
-      }
+ @media (max-width: 520px) {
+ main {
+ padding: 42px 0;
+ }
 
-      .intro {
-        font-size: 19px;
-      }
+ .intro {
+ font-size: 19px;
+ }
 
-      .notice {
-        padding: 23px;
-      }
+ .notice {
+ padding: 23px;
+ }
 
-      header {
-        padding: 23px 0;
-      }
-    }
+ header {
+ padding: 23px 0;
+ }
+ }
 
-    .schedule-table {
-      width: 100%;
-      border-collapse: collapse;
-      table-layout: fixed;
-      margin-top: 18px;
-      text-align: left;
-    }
+ .schedule-table {
+ width: 100%;
+ border-collapse: collapse;
+ table-layout: fixed;
+ margin-top: 18px;
+ text-align: left;
+ }
 
-    .schedule-table th,
-    .schedule-table td {
-      padding: 13px 10px;
-      border-bottom: 1px solid #dce2dc;
-      vertical-align: top;
-      overflow-wrap: break-word;
-    }
+ .schedule-table th,
+ .schedule-table td {
+ padding: 13px 10px;
+ border-bottom: 1px solid #dce2dc;
+ vertical-align: top;
+ overflow-wrap: break-word;
+ }
 
-    .schedule-table thead th {
-      color: var(--muted);
-      font-size: 13px;
-      font-weight: 700;
-    }
+ .schedule-table thead th {
+ color: var(--muted);
+ font-size: 13px;
+ font-weight: 700;
+ }
 
-    .schedule-table tbody th { font-weight: 400; }
-    .schedule-table td:last-child { font-weight: 700; }
-    .schedule-table time { white-space: nowrap; }
-    .schedule-table tbody tr:last-child > * { border-bottom: 0; }
-    .schedule-note { margin-top: 14px; color: var(--muted); font-size: 14px; }
+ .schedule-table tbody th { font-weight: 400; }
+ .schedule-table td:last-child { font-weight: 700; }
+ .schedule-table time { white-space: nowrap; }
+ .schedule-table tbody tr:last-child > * { border-bottom: 0; }
+ .schedule-note { margin-top: 14px; color: var(--muted); font-size: 14px; }
 
-    @media (max-width: 600px) {
-      .schedule-table { font-size: 14px; }
-      .schedule-table th, .schedule-table td { padding: 10px 4px; }
-    }
-  </style>
+ @media (max-width: 600px) {
+ .schedule-table { font-size: 14px; }
+ .schedule-table th, .schedule-table td { padding: 10px 4px; }
+ }
+ </style>
 </head>
 
 <body>
-  <div class="wrap">
-    <header>
-      <img
-        class="logo"
-        src="./logo.png"
-        alt="Radio Österåkers logotyp"
-      >
-      <span class="brand">Radio Österåker 103.7</span>
-    </header>
+ <div class="wrap">
+ <header>
+ <img
+ class="logo"
+ src="./logo.png"
+ alt="Radio Österåkers logotyp"
+ >
+ <span class="brand">Radio Österåker 103.7</span>
+ </header>
 
-    <main>
-      <div class="eyebrow">Information till våra kära lyssnare</div>
+ <main>
+ <div class="eyebrow">Information till våra kära lyssnare</div>
 
-      <h1>En tillfällig sida för att hålla kontakten.</h1>
+ 
 
-      <p class="intro">
-        Radio Österåkers ordinarie hemsida är för närvarande otillgänglig.
-        Den här tillfälliga sidan är tänkt att ge våra lyssnare aktuell information.
-      </p>
+ <!-- Senaste uppdateringen ligger överst. -->
+<section class="notice latest" aria-labelledby="update-2026-12-25">
+<div class="update-meta">
+<span class="update-label">Senaste nytt</span>
+<time datetime="2026-12-25">25 december 2026</time>
+</div>
+<h1 id="update-2026-12-25" style="font-family:inherit; font-size:21px; font-weight:700; line-height:1.4; letter-spacing:normal; margin:0 0 10px;">Kuppen</h1>
+<p>Ja, vad var det egentligen som hände? Jo, en sosse, en PRO-gubbe och en kristdemokrat försökte på bedrägligt vis (med en ogiltig röst på årsmötet) ta över Radio Österåker.</p>
+<p>De skrev ett falskt protokoll (som bara de kände till) och lyckades lura Nordea att skriva över radions konton på PRO-gubben. Med samma falska protokoll var de även nära att få Mediemyndigheten att skriva över sändningstillståndet på sosse-kvinnan. De lyckades även lura säkerhetschefen och kommundirektören på Österåkers kommun med samma falska protokoll. Och vips låstes radiofolket ut från studion.</p>
+<p>Efter sju sorger och åtta bedrövelser är sändningstillståndet räddat. Efter ett halvt år har Nordea lämnat tillbaka radions konton. Nu väntar vi på kommunen som "bara" haft adekvat information sedan 30 november.</p>
+<p>Och så undrar vi vart 2025 års bokföring tog vägen. Pärmen stals i april och hamnade hos PRO-gubben som säger att kristdemokraten har lämnat den till "utredaren" på kommunen. I vilket skick har vi ingen aning om. Och inte vet vi vem "utredaren" är heller. Annars är det lugnt... / Monica</p>
+</section>
 
-      <!-- Senaste uppdateringen ligger överst. -->
-      <section class="notice latest" aria-labelledby="update-2026-12-21">
-        <div class="update-meta">
-          <span class="update-label">Senaste nytt</span>
-          <time datetime="2026-12-21">21 december 2026</time>
-        </div>
 
-        <h2 id="update-2026-12-21">
-          Nu kan du höra Radio Österåker igen på 103,7📻
-        </h2>
+ <section class="notice" aria-labelledby="update-2026-12-21">
+ <div class="update-meta">
+ 
+ <time datetime="2026-12-21">21 december 2026</time>
+ </div>
 
-        <p>
-          eller <a href="http://lyssna.osteraker.se/live-320"
-            target="_blank" rel="noopener"
-            aria-label="Lyssna här på nätet (öppnas i en ny flik)"
-            style="color:inherit; font-weight:700;">här på nätet radio.osteraker.se</a>
-        </p>
+ <h2 id="update-2026-12-21">
+ Nu kan du höra Radio Österåker igen på 103,7📻
+ </h2>
 
-        <p>
-          Från alla oss på Radio Österåker<br>
-          <strong>En riktigt GOD JUL och ett GOTT NYTT ÅR!🎅🎄</strong>
-        </p>
-      </section>
+ <p>
+ eller <a href="http://lyssna.osteraker.se/live-320"
+ target="_blank" rel="noopener"
+ aria-label="Lyssna här på nätet (öppnas i en ny flik)"
+ style="color:inherit; font-weight:700;">här på nätet radio.osteraker.se</a>
+ </p>
 
-      <section class="notice schedule" aria-labelledby="schedule-heading">
-        <h2 id="schedule-heading">Programtablå</h2>
+ <p>
+ Från alla oss på Radio Österåker<br>
+ <strong>En riktigt GOD JUL och ett GOTT NYTT ÅR!🎅🎄</strong>
+ </p>
+ </section>
 
-       <table class="schedule-table" aria-labelledby="schedule-heading">
-          <colgroup>
-            <col style="width:35%;">
-            <col style="width:65%;">
-          </colgroup>
-          <thead>
-            <tr><th scope="col">Tid</th><th scope="col">Program</th></tr>
-          </thead>
-          <tbody>
-            <tr>
-              <th colspan="2" scope="colgroup">Fredag 25 december 2026</th>
-            </tr>
-            <tr>
-              <td><time datetime="2026-12-25T10:00:00+01:00">10.00</time> – <time datetime="2026-12-25T12:00:00+01:00">12.00</time></td>
-              <td>Hasse på Skäret (R)</td>
-            </tr>
-            <tr>
-              <td><time datetime="2026-12-25T12:00:00+01:00">12.00</time> – <time datetime="2026-12-25T13:00:00+01:00">13.00</time></td>
-              <td>En rolig timme</td>
-            </tr>
-            <tr>
-              <td><time datetime="2026-12-25T19:30:00+01:00">19.30</time> – <time datetime="2026-12-25T20:30:00+01:00">20.30</time></td>
-              <td>Rock Off Julspecial🎄</td>
-            </tr>
-            <tr>
-              <td><time datetime="2026-12-25T20:30:00+01:00">20.30</time> – <time datetime="2026-12-25T21:30:00+01:00">21.30</time></td>
-              <td>Jul med Dansband &amp; Annat Svenskt🎄</td>
-            </tr>
-            <tr>
-              <th colspan="2" scope="colgroup">Lördag 26 december 2026</th>
-            </tr>
-            <tr>
-              <td><time datetime="2026-12-26T18:00:00+01:00">18.00</time> – <time datetime="2026-12-26T19:30:00+01:00">19.30</time></td>
-              <td>Walléns Konditori (R)</td>
-            </tr>
-            <tr>
-              <th colspan="2" scope="colgroup">Söndag 27 december 2026</th>
-            </tr>
-            <tr>
-              <td><time datetime="2026-12-27T10:00:00+01:00">10.00</time> – <time datetime="2026-12-27T11:00:00+01:00">11.00</time></td>
-              <td>Real Country</td>
-            </tr>
-            <tr>
-              <td><time datetime="2026-12-27T13:00:00+01:00">13.00</time> – <time datetime="2026-12-27T13:20:00+01:00">13.20</time></td>
-              <td>Radioandakt</td>
-            </tr>
-            <tr>
-              <td><time datetime="2026-12-27T21:00:00+01:00">21.00</time> – <time datetime="2026-12-27T22:00:00+01:00">22.00</time></td>
-              <td>Veckans Färskingar Julspecial🎄</td>
-            </tr>
-            <tr>
-              <th colspan="2" scope="colgroup">Måndag 28 december 2026</th>
-            </tr>
-            <tr>
-              <td><time datetime="2026-12-28T12:00:00+01:00">12.00</time> – <time datetime="2026-12-28T13:00:00+01:00">13.00</time></td>
-              <td>En rolig timme (R)</td>
-            </tr>
-            <tr>
-              <td><time datetime="2026-12-28T16:00:00+01:00">16.00</time> – <time datetime="2026-12-28T17:00:00+01:00">17.00</time></td>
-              <td>Real Country (R)</td>
-            </tr>
-          </tbody>
-        </table>
-        <p class="schedule-note">(R) = repris. Alla tider är svensk tid.</p>
-      </section>
+ <section class="notice schedule" aria-labelledby="schedule-heading">
+ <h2 id="schedule-heading">Programtablå</h2>
+
+ <table class="schedule-table" aria-labelledby="schedule-heading">
+ <colgroup>
+ <col style="width:35%;">
+ <col style="width:65%;">
+ </colgroup>
+ <thead>
+ <tr><th scope="col">Tid</th><th scope="col">Program</th></tr>
+ </thead>
+ <tbody>
+ <tr>
+ <th colspan="2" scope="colgroup">Lördag 26 december 2026</th>
+ </tr>
+ <tr>
+ <td><time datetime="2026-12-26T18:00:00+01:00">18.00</time> – <time datetime="2026-12-26T19:30:00+01:00">19.30</time></td>
+ <td>Walléns Konditori (R)</td>
+ </tr>
+ <tr>
+ <th colspan="2" scope="colgroup">Söndag 27 december 2026</th>
+ </tr>
+ <tr>
+ <td><time datetime="2026-12-27T10:00:00+01:00">10.00</time> – <time datetime="2026-12-27T11:00:00+01:00">11.00</time></td>
+ <td>Real Country</td>
+ </tr>
+ <tr>
+ <td><time datetime="2026-12-27T13:00:00+01:00">13.00</time> – <time datetime="2026-12-27T13:20:00+01:00">13.20</time></td>
+ <td>Radioandakt</td>
+ </tr>
+ <tr>
+ <td><time datetime="2026-12-27T21:00:00+01:00">21.00</time> – <time datetime="2026-12-27T22:00:00+01:00">22.00</time></td>
+ <td>Veckans Färskingar Julspecial🎄</td>
+ </tr>
+ <tr>
+ <th colspan="2" scope="colgroup">Måndag 28 december 2026</th>
+ </tr>
+ <tr>
+ <td><time datetime="2026-12-28T12:00:00+01:00">12.00</time> – <time datetime="2026-12-28T13:00:00+01:00">13.00</time></td>
+ <td>En rolig timme (R)</td>
+ </tr>
+ <tr>
+ <td><time datetime="2026-12-28T16:00:00+01:00">16.00</time> – <time datetime="2026-12-28T17:00:00+01:00">17.00</time></td>
+ <td>Real Country (R)</td>
+ </tr>
+ <tr><th colspan="2" scope="colgroup">Tisdag 29 december 2026</th></tr>
+<tr><td><time datetime="2026-12-29T10:00:00+01:00">10.00</time> – <time datetime="2026-12-29T11:00:00+01:00">11.00</time></td><td>Rock Off Julspecial (R)</td></tr>
+<tr><td><time datetime="2026-12-29T18:00:00+01:00">18.00</time> – <time datetime="2026-12-29T19:30:00+01:00">19.30</time></td><td>Walléns Konditori</td></tr>
+<tr><th colspan="2" scope="colgroup">Onsdag 30 december 2026</th></tr>
+<tr><td><time datetime="2026-12-30T10:00:00+01:00">10.00</time> – <time datetime="2026-12-30T11:00:00+01:00">11.00</time></td><td>Jul med Dansband &amp; Annat Svenskt (R)</td></tr>
+<tr><td><time datetime="2026-12-30T16:00:00+01:00">16.00</time> – <time datetime="2026-12-30T18:00:00+01:00">18.00</time></td><td>Hasse på Skäret</td></tr>
+</tbody>
+ </table>
+ <p class="schedule-note">(R) = repris. Alla tider är svensk tid.</p>
+ </section>
 
 
 
-      <section class="notice" aria-labelledby="update-2026-11-04">
-        <div class="update-meta">
-          <time datetime="2026-11-04">4 november 2026</time>
-        </div>
+ <section class="notice" aria-labelledby="update-2026-11-04">
+ <div class="update-meta">
+ <time datetime="2026-11-04">4 november 2026</time>
+ </div>
 
-        <h2 id="update-2026-11-04">
-          Varför hörs det bara vågskvalp i Radio Österåker?
-        </h2>
+ <h2 id="update-2026-11-04">
+ Varför hörs det bara vågskvalp i Radio Österåker?
+ </h2>
 
-        <p>
-          Vid Radio Österåkers årsmöte skrevs ett protokoll med allvarliga
-          felaktigheter enligt den neutrale årsmötesordföranden. Han vägrade
-          därför skriva under protokollet och därmed kunde inte årsmötet
-          godkännas.
-        </p>
+ <p>
+ Vid Radio Österåkers årsmöte skrevs ett protokoll med allvarliga
+ felaktigheter enligt den neutrale årsmötesordföranden. Han vägrade
+ därför skriva under protokollet och därmed kunde inte årsmötet
+ godkännas.
+ </p>
 
-        <p>
-          Helt enligt reglerna hölls då ett nytt årsmöte och nu gick det
-          bättre. Här skulle allt kunna vara frid och fröjd men tre
-          föreningar i Radio Österåker (Socialdemokraterna, KD och PRO)
-          ansåg att det första felaktiga protokollet skulle gälla.
-        </p>
+ <p>
+ Helt enligt reglerna hölls då ett nytt årsmöte och nu gick det
+ bättre. Här skulle allt kunna vara frid och fröjd men tre
+ föreningar i Radio Österåker (Socialdemokraterna, KD och PRO)
+ ansåg att det första felaktiga protokollet skulle gälla.
+ </p>
 
-        <p>
-          De gick till banken (Nordea) och hävdade att den nya kassören
-          från PRO skulle ha tillgång till Radio Österåkers pengar och
-          på något sätt lurades banken att tro på detta.
-        </p>
+ <p>
+ De gick till banken (Nordea) och hävdade att den nya kassören
+ från PRO skulle ha tillgång till Radio Österåkers pengar och
+ på något sätt lurades banken att tro på detta.
+ </p>
 
-        <p>
-          Naturligtvis protesterade Radio Österåker och den rätte kassören,
-          varpå Nordea låste kontot för alla och det gick inte längre
-          att betala STIM-avgifter mm.
-        </p>
+ <p>
+ Naturligtvis protesterade Radio Österåker och den rätte kassören,
+ varpå Nordea låste kontot för alla och det gick inte längre
+ att betala STIM-avgifter mm.
+ </p>
 
-        <p>
-          Kommunen gillade inte "bråket" och stängde radiostudion i
-          ALCEA-huset under en månad och vill se problemet löst innan
-          de ger oss tillgång till studion igen.
-        </p>
+ <p>
+ Kommunen gillade inte "bråket" och stängde radiostudion i
+ ALCEA-huset under en månad och vill se problemet löst innan
+ de ger oss tillgång till studion igen.
+ </p>
 
-        <p>
-          I samband med allt detta drabbades internet och miljontals
-          hemsidor av mycket allvarliga säkerhetsproblem vilket ledde
-          till att hemsidor över hela världen stängdes ner, däribland
-          Radio Österåkers.
-        </p>
+ <p>
+ I samband med allt detta drabbades internet och miljontals
+ hemsidor av mycket allvarliga säkerhetsproblem vilket ledde
+ till att hemsidor över hela världen stängdes ner, däribland
+ Radio Österåkers.
+ </p>
 
-        <p>
-          Nu hoppas vi dock vara på god väg att lösa problemen och
-          snart kunna starta våra sändningar igen.
-        </p>
-      </section>
+ <p>
+ Nu hoppas vi dock vara på god väg att lösa problemen och
+ snart kunna starta våra sändningar igen.
+ </p>
+ </section>
 
-      <!-- Tidigare information finns kvar nedanför. -->
-      <section class="notice" aria-labelledby="info-heading">
-        <div class="update-meta">
-          <time datetime="2026-10-30">30 oktober 2026</time>
-        </div>
+ <!-- Tidigare information finns kvar nedanför. -->
+ <section class="notice" aria-labelledby="info-heading">
+ <div class="update-meta">
+ <time datetime="2026-10-30">30 oktober 2026</time>
+ </div>
 
-        <h2 id="info-heading">Information om situationen</h2>
+ <h2 id="info-heading">Information om situationen</h2>
 
-        <p>
-          Den ordinarie hemsidan ligger på datorer i kommunens lokaler.
-          Dessa datorer är tyvärr för närvarande nedstängda vilket inte
-          ligger i våra händer. På grund av detta så går ordinarie
-          hemsida inte att nå.
-        </p>
+ <p>
+ Den ordinarie hemsidan ligger på datorer i kommunens lokaler.
+ Dessa datorer är tyvärr för närvarande nedstängda vilket inte
+ ligger i våra händer. På grund av detta så går ordinarie
+ hemsida inte att nå.
+ </p>
 
-        <p>
-          Mer information kommer att läggas till här när sidans innehåll
-          är klart för publicering.
-        </p>
+ <p>
+ Mer information kommer att läggas till här när sidans innehåll
+ är klart för publicering.
+ </p>
 
-        <p>
-          Ni kan som vanligt nå oss på <b>radio.osteraker@gmail.com</b>
-          och vi tar tacksamt emot glada hejarop.
-        </p>
+ <p>
+ Ni kan som vanligt nå oss på <b>radio.osteraker@gmail.com</b>
+ och vi tar tacksamt emot glada hejarop.
+ </p>
 
-        <p>På återhörande!</p>
-      </section>
+ <p>På återhörande!</p>
+ </section>
 
-      <p class="thanks">
-        Tack för att du lyssnar och för att du bryr dig!
-      </p>
+ <p class="thanks">
+ Tack för att du lyssnar och för att du bryr dig!
+ </p>
 
-      <p>
-        Webbradion är igång igen. Klicka nedan för att lyssna.
-      </p>
+ <p>
+ Webbradion är igång igen. Klicka nedan för att lyssna.
+ </p>
 
-      <a
-        class="listen-button"
-        href="http://lyssna.osteraker.se/live-320"
-        target="_blank"
-        rel="noopener"
-      >
-        ▶ Lyssna på webbradion
-      </a>
+ <a
+ class="listen-button"
+ href="http://lyssna.osteraker.se/live-320"
+ target="_blank"
+ rel="noopener"
+ >
+ ▶ Lyssna på webbradion
+ </a>
 
-      <p class="listen-help">
-        Öppnas i en ny flik. Tryck på spela om ljudet inte startar direkt.
-      </p>
-    </main>
+ <p class="listen-help">
+ Öppnas i en ny flik. Tryck på spela om ljudet inte startar direkt.
+ </p>
+ </main>
 
-    <footer>
-      <span>Radio Österåker · Tillfällig informationssida</span>
-      <span>
-        Uppdaterad den <time datetime="2026-12-24">24 december 2026</time>
-      </span>
-    </footer>
-  </div>
+ <footer>
+ <span>Radio Österåker · Tillfällig informationssida</span>
+ <span>
+ Uppdaterad den <time datetime="2026-12-25">25 december 2026</time>
+ </span>
+ </footer>
+ </div>
 </body>
 </html>
